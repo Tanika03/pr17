@@ -36,10 +36,10 @@
         <p>Добавь ярких красок в свое приключение</p></div>
       <div class="store">
         <div class="tabs">
-          <div class="tab active" data-category="ranks" onclick="setCategory('ranks')">Привилегии</div>
-          <div class="tab" data-category="cases" onclick="setCategory('cases')">Кейсы</div>
-          <div class="tab" data-category="shards" onclick="setCategory('shards')">Осколки</div>
-          <div class="tab" data-category="other" onclick="setCategory('other')">Разное</div>
+          <div class="tab active" data-category="ranks" onclick="setCategory('ranks')" role="button" tabindex="0" aria-pressed="true">Привилегии</div>
+          <div class="tab" data-category="cases" onclick="setCategory('cases')" role="button" tabindex="0" aria-pressed="false">Кейсы</div>
+          <div class="tab" data-category="shards" onclick="setCategory('shards')" role="button" tabindex="0" aria-pressed="false">Осколки</div>
+          <div class="tab" data-category="other" onclick="setCategory('other')" role="button" tabindex="0" aria-pressed="false">Разное</div>
         </div>
         <div class="store-body">
           <div class="store-preview">
@@ -56,8 +56,8 @@
           <div id="product-description"></div>
           <div class="term-label">Срок действия</div>
           <div class="terms">
-            <span class="selected" onclick="setTerm(this,'На месяц')">На месяц</span>
-            <span onclick="setTerm(this,'Навсегда')">Навсегда</span>
+            <span class="selected" onclick="setTerm(this,'На месяц')" role="button" tabindex="0" aria-pressed="true">На месяц</span>
+            <span onclick="setTerm(this,'Навсегда')" role="button" tabindex="0" aria-pressed="false">Навсегда</span>
           </div>
           <button id="choose-product" class="orange" onclick="selectProduct()">Выбрать за 39 ₽</button>
           <p class="fineprint">Посмотреть описание выбранного набора</p>
@@ -112,9 +112,9 @@
       <p>Не является официальным продуктом Minecraft. Не одобрено Mojang или Microsoft и не связано с ними.</p>
     </div>
     </div>
-    <div class="overlay" id="dialog">
+    <div class="overlay" id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
       <div class="modal">
-        <div class="modal-close" onclick="closeDialog()">×</div>
+        <div class="modal-close" role="button" tabindex="0" aria-label="Закрыть окно" onclick="closeDialog()">×</div>
         <div class="pill">BloodMine</div>
         <h2 id="dialog-title">Информация</h2>
         <p id="dialog-text"></p>
@@ -122,7 +122,7 @@
       </div>
     </div>
     <div class="toast" id="toast"></div>
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/effects.js"></script>
+    <script defer="" src="assets/js/app.js"></script>
+    <script defer="" src="assets/js/effects.js"></script>
 </body>
 </html>

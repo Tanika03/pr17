@@ -889,3 +889,21 @@ a:focus-visible { outline: 3px solid #ffd27a; outline-offset: 3px; }
 
 .hero h1 { font-size: 40px; letter-spacing: -.8px; }
 @media (max-width:767px){.hero h1{font-size:clamp(28px,8vw,38px)}}
+
+/* Выделение элементов при управлении с клавиатуры */
+:focus-visible {
+    outline: 3px solid #ffd27a;
+    outline-offset: 3px;
+}
+
+.nav a:focus-visible,
+.tab:focus-visible,
+.rule-heading:focus-visible,
+.terms span:focus-visible,
+.product-row:focus-visible,
+.modal-close:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #ffd27a;
+    outline-offset: 3px;
+}
